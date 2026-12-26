@@ -31,15 +31,19 @@ I'm **MD TARIK IZHAR**, a passionate developer who enjoys solving problems with 
 
 ---
 
-## 🌟 Highlighted Projects  
+## 🌟 Highlighted Projects
 
-### 🎵 [Spotify Clone](https://spotify-clone-kappa-rouge-91.vercel.app/)  
-A music streaming web app UI similar to Spotify, built with **HTML, CSS, JavaScript**.  
+### 💬 [SigmaChatGPT](https://sigma-chat-gpt.vercel.app/)
 
-### 🎮 [Simon Says Game](simon-game-oul1-f5fn0cp2x-mdtarik-izhars-projects.vercel.app)  
-A fun memory-based game made using **HTML, CSS, JavaScript**.  
+An AI-powered chatbot application inspired by ChatGPT, built using **React.js, Node.js, Express.js, OpenAI API, and MongoDB**. Features include AI-generated responses, chat history, and conversation management.
 
----
+### 🐙 [GitHub Clone](https://aws-frontend-github-clone.vercel.app/auth)
+
+A GitHub-inspired web application featuring user authentication, profile management, and repository-related functionality, built using **React.js, Node.js, Express.js, and MongoDB**.
+
+### 🎥 [Zoom Video Clone](https://zoom-video-clone-frontend.onrender.com/)
+
+A real-time video conferencing application inspired by Zoom, built using **React.js, Node.js, Express.js, and Socket.IO**.
 
 ## 📊 GitHub Stats  
 
